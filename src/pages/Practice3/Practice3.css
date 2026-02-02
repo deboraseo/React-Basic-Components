@@ -1,0 +1,38 @@
+.practice-page {
+  padding: 20px;
+  background-color: white;
+   margin: 20px;
+}
+
+h1 {
+  margin: 20px 0;
+}
+
+input {
+  width: 100%;
+}
+
+button {
+  width: 100px;
+}
+
+.search-info {
+  margin: 20px 0px;
+}
+
+/* .items-container {
+
+} */
+
+.item {
+  display: flex;
+  height: 80px;
+  justify-content: space-between;
+
+
+  padding: 10px;
+  margin-bottom: 20px;
+  
+
+  background-color: #f9f9f9;
+}

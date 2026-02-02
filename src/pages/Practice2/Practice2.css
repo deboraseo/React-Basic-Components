@@ -1,0 +1,35 @@
+.form-container {
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.subtitle {
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.error-message {
+  color: red;
+  font-size: 9px;
+}
+
+.signup-button {
+  color: white;
+  background-color: #667eea;
+}
+
+.signup-button:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}

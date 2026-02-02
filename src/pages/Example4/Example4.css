@@ -1,0 +1,175 @@
+/* CSS EXERCÍCIO 4: ACCORDION */
+
+.accordion-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #f0f0f0;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.mode-toggle label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #666;
+}
+
+.mode-toggle input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.bulk-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.bulk-actions button {
+  padding: 8px 16px;
+  background: #f0f0f0;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s;
+}
+
+.bulk-actions button:hover {
+  background: #e0e0e0;
+}
+
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordion-item {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.accordion-item:hover {
+  border-color: #667eea;
+}
+
+.accordion-item.open {
+  border-color: #667eea;
+}
+
+.accordion-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  color: black;
+  background: #f9f9f9;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.accordion-header:hover {
+  background: #f0f0f0;
+}
+
+.accordion-item.open .accordion-header {
+  background: #667eea;
+  color: white;
+}
+
+.accordion-title {
+  font-size: 16px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.accordion-icon {
+  font-size: 24px;
+  font-weight: bold;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 50%;
+  color: #667eea;
+  transition: all 0.3s;
+}
+
+.accordion-item.open .accordion-icon {
+  transform: rotate(180deg);
+  background: white;
+  color: #667eea;
+}
+
+/* esse transition é o que fecha, importante ter height */
+.accordion-content-wrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-out;
+}
+
+/* esse transition é o que abre, importante ter height */
+.accordion-item.open .accordion-content-wrapper {
+  max-height: 500px;
+  transition: max-height 0.4s ease-in;
+}
+
+.accordion-content {
+  padding: 20px;
+  background: white;
+  color: #555;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .accordion-container {
+    padding: 20px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .accordion-title {
+    font-size: 14px;
+  }
+
+  .accordion-content {
+    font-size: 14px;
+    padding: 15px;
+  }
+}
+
